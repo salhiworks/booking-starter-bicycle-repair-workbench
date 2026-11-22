@@ -41,7 +41,7 @@ workshop and your own work (and, with their consent, your riders).**
 
 | Package | Licence | Notes |
 |---|---|---|
-| `@profitstudio/booking-engine` 2.0.0-beta.3 | MIT | The booking engine and the packaged dashboard |
+| `@profitstudio/booking-engine` 2.0.0-beta.4 | MIT | The booking engine and the packaged dashboard |
 | `react`, `react-dom` | MIT | |
 | `@fontsource/barlow` | OFL-1.1 | Typeface (Barlow — Jeremy Tribby, github.com/jpt/barlow) |
 | `@fontsource/barlow-semi-condensed` | OFL-1.1 | Typeface (Barlow Semi Condensed — Jeremy Tribby, github.com/jpt/barlow) |
