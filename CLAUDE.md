@@ -6,7 +6,7 @@ Lawrenceville, Pittsburgh: repair assessments, a pre-ride safety check, tune-ups
 shifting work, wheel and tyre service for road, gravel, commuter and touring bikes, and bike
 fitting) for the owner to make their own. Its identity lives in `src/site.config.ts`;
 `CUSTOMIZE.md` is the prompt that personalizes it. Built around
-**@profitstudio/booking-engine** **2.0.0-beta.4** (pinned; lock in `booking-engine.lock.json`).
+**@profitstudio/booking-engine** **2.0.0** (pinned; lock in `booking-engine.lock.json`).
 The engine owns booking; this project owns the public design.
 
 Read before changing anything:
