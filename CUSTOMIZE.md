@@ -18,7 +18,7 @@ Open and change only these files; don't explore the rest of the project:
 2. index.html and admin/index.html — the workshop name, city and description in <title>,
    the meta description and the og tags.
 3. src/content/site.ts — rewrite every DEFAULT text for my workshop: the name mark
-   (brand.wordmark — one short word) and the line under it, the line above the headline,
+   (brand.wordmark, up to 40 characters) and the line under it, the line above the headline,
    headline, introduction, the "not sure?" link, the "We work on" title and lines and the
    line about what we don't work on, the services intro, the three "How appointments work"
    facts, the three kind notes, the "Not sure?" band, the note about prices, the bench intro
